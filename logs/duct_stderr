@@ -1,0 +1,39 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:17:39,908 [    INFO] Validating 10 files
+2026-12-13 06:17:51,196 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:51,223 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:51,864 [    INFO] [1/10] sub-G2-10-LP-NN-AIR/sub-G2-10-LP-NN-AIR_ecephys.nwb: OK
+2026-12-13 06:17:51,924 [    INFO] [2/10] sub-Gamry-Ref-600-Open-lead/sub-Gamry-Ref-600-Open-lead_ecephys.nwb: OK
+2026-12-13 06:17:52,209 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,243 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,258 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,560 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,753 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:17:52,871 [    INFO] [3/10] sub-G2-09-LP-TDT-PBS/sub-G2-09-LP-TDT-PBS_ecephys.nwb: OK
+2026-12-13 06:17:52,937 [    INFO] [4/10] sub-G2-10-TER-NN-PBS/sub-G2-10-TER-NN-PBS_ecephys.nwb: OK
+2026-12-13 06:17:52,950 [    INFO] [5/10] sub-G2-10-LP-NN-PBS/sub-G2-10-LP-NN-PBS_ecephys.nwb: OK
+2026-12-13 06:17:53,171 [    INFO] [6/10] sub-Gamry-Ref-600-Short-lead/sub-Gamry-Ref-600-Short-lead_ecephys.nwb: OK
+2026-12-13 06:17:53,352 [    INFO] [7/10] sub-G2-09-TER-TDT-AIR/sub-G2-09-TER-TDT-AIR_ecephys.nwb: OK
+2026-12-13 06:17:53,430 [    INFO] [8/10] sub-G2-10-TER-NN-AIR/sub-G2-10-TER-NN-AIR_ecephys.nwb: OK
+2026-12-13 06:17:53,937 [    INFO] [9/10] sub-G2-09-LP-TDT-AIR/sub-G2-09-LP-TDT-AIR_ecephys.nwb: OK
+2026-12-13 06:17:53,999 [    INFO] [10/10] sub-G2-09-TER-TDT-PBS/sub-G2-09-TER-TDT-PBS_ecephys.nwb: OK
+2026-12-13 06:17:55,045 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 10
+By severity:
+  INFO: 10
+By validator:
+  dandi: 10
+By standard:
+  DANDI-LAYOUT: 10
+2026-12-13 06:17:55,046 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.17.37Z-4167.log
+2026-12-13 06:17:55,762 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.17.55Z-8214.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
